@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--HEAD-START-->
+<title>Sagnik Ghosh</title>
+<meta name="description" content="Sagnik Ghosh, PhD student in Electrical and Computer Engineering at Carnegie Mellon University. Neural rendering, novel view synthesis, computational displays and holography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+/* One narrow column, photo beside the bio, publications as thumbnail + text rows (the familiar academic layout). Light only. */
+:root {
+  --ink: #1d2128; --ink2: #3d4450; --mute: #6a7280; --line: #e4e7ec; --soft: #f5f6f8; --paper: #ffffff;
+  --link: #1a5fb4; --link-hover: #0e3f7a; --new: #b5531a;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 880px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); padding-block: 56px 40px; }
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+h1, h2 { font-family: var(--serif); font-weight: 600; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5vw, 2.6rem); letter-spacing: -0.01em; line-height: 1.15; }
+h2 { font-size: 1.45rem; margin-bottom: 14px; }
+p { margin: 0 0 12px; text-wrap: pretty; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 36px; align-items: start; }
+.intro .role { color: var(--mute); margin: 6px 0 18px; font-size: 1.02rem; }
+.intro img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; display: block; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-weight: 600; }
+.links .sep { color: var(--line); }
+section { margin-top: 48px; }
+.pub { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-top: 1px solid var(--line); align-items: start; }
+.pub:first-of-type { border-top: 0; padding-top: 4px; }
+.pub .thumb { width: 180px; aspect-ratio: 1; border-radius: 8px; overflow: hidden; background: var(--soft); }
+.pub .thumb video, .pub .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pub .title { font-weight: 700; font-size: 1.06rem; line-height: 1.35; display: inline-block; margin-bottom: 4px; }
+.pub .authors { color: var(--ink2); }
+.pub .authors b { color: var(--ink); }
+.pub .venue { font-style: italic; color: var(--ink2); }
+.pub .plinks { margin: 4px 0 8px; }
+.pub .plinks a + a::before, .pub .plinks span + a::before { content: " / "; color: var(--mute); }
+.pub .muted { color: var(--mute); }
+.pub .blurb { color: var(--ink2); font-size: 0.98rem; margin: 0; }
+.news { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.news li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; }
+.news time { color: var(--mute); font-variant-numeric: tabular-nums; }
+.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.plain b { font-weight: 600; }
+.plain .meta { color: var(--mute); }
+.rows { display: grid; gap: 6px; }
+.rows div { display: flex; justify-content: space-between; gap: 16px; }
+.rows span:last-child { color: var(--mute); white-space: nowrap; font-variant-numeric: tabular-nums; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--mute); font-size: 0.9rem; }
+@media (max-width: 640px) {
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .intro img { order: -1; width: 140px; height: 140px; }
+  .pub { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .pub .thumb { width: 100%; max-width: 320px; }
+  .news li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .rows div { flex-direction: column; gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .pub video { display: none; } }
+</style>
+<!--HEAD-END-->
+</head>
+<body>
+<!--BODY-START-->
+<div class="wrap">
+  <header class="intro">
+    <div>
+      <h1>Sagnik Ghosh</h1>
+      <p class="role">PhD student, Electrical and Computer Engineering, Carnegie Mellon University</p>
+      <p>I am a PhD student at Carnegie Mellon University, advised by Prof. Aswin C. Sankaranarayanan in the <a href="https://imagesci.ece.cmu.edu/">Image Science Lab</a>. I work on neural rendering, novel view synthesis, computational displays and holography.</p>
+      <p>Before CMU, I received my B.Tech. in Electrical Engineering from IIT Madras, where I worked on single-photon stereo imaging with Prof. Mohit Gupta and on lensless stereo imaging with Prof. Kaushik Mitra.</p>
+      <div class="links">
+        <a href="mailto:sagnikg@andrew.cmu.edu">sagnikg [at] andrew.cmu.edu</a>
+        <a href="cv.pdf">CV</a>
+        <a href="https://scholar.google.com/citations?user=BGOyTcQAAAAJ">Google Scholar</a>
+        <a href="https://github.com/sagnikgh1">GitHub</a>
+        <a href="https://www.linkedin.com/in/sagnik-ghosh3141">LinkedIn</a>
+      </div>
+    </div>
+    <img src="static/img/sagnik.jpg" alt="Photo of Sagnik Ghosh" width="200" height="200">
+  </header>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div class="pub">
+      <a class="thumb" href="https://sagnikgh1.github.io/token-routing/" aria-label="Project page: Tokens as Locality-Preserving Anchors">
+        <video src="static/img/token_routing.mp4" poster="static/img/token_routing.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+      </a>
+      <div>
+        <a class="title" href="https://sagnikgh1.github.io/token-routing/">Tokens as Locality-Preserving Anchors: Scalable Novel View Synthesis with Target-Adaptive Token Routing</a>
+        <div class="authors"><b>Sagnik Ghosh</b>, Aswin C. Sankaranarayanan</div>
+        <div class="venue">arXiv preprint, 2026</div>
+        <div class="plinks"><a href="https://sagnikgh1.github.io/token-routing/">project page</a><a href="https://arxiv.org/abs/2611.31156">arXiv</a><a href="https://arxiv.org/pdf/2611.31156">pdf</a></div>
+        <p class="blurb">A lightweight router picks, for every target viewpoint, the few source tokens that a view synthesis transformer's decoder needs, so rendering stays fast as source views are added. With 24 source views and two views' worth of tokens, it renders 6.4 times faster than LagerNVS, at a PSNR 0.68&nbsp;dB lower.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="thumb" href="https://ieeexplore.ieee.org/abstract/document/11668884" aria-label="Paper: Pancake Multisource Holography">
+        <video src="static/img/pancake.mp4" poster="static/img/pancake_thumb.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+      </a>
+      <div>
+        <a class="title" href="https://ieeexplore.ieee.org/abstract/document/11668884">Pancake Multisource Holography</a>
+        <div class="authors"><b>Sagnik Ghosh</b>, Praneeth Chakravarthula, Aswin C. Sankaranarayanan</div>
+        <div class="venue">IEEE International Conference on Computational Photography (ICCP), 2026</div>
+        <div class="plinks"><a href="https://ieeexplore.ieee.org/abstract/document/11668884">paper</a></div>
+        <p class="blurb">A multisource holographic display that breaks the memory effect with a single reflective phase SLM, replacing the second modulator of prior designs with polarization-based optical folding. We built the hardware prototype and its per-source calibration, characterized the micron-scale alignment sensitivity that limits this class of design, and showed that randomized shifts during optimization improve robustness to it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time datetime="2026-11">Nov 2026</time><span>Our token routing paper is on <a href="https://arxiv.org/abs/2611.31156">arXiv</a>, with a <a href="https://sagnikgh1.github.io/token-routing/">project page</a> and an interactive viewer.</span></li>
+      <li><time datetime="2026-07">Jul 2026</time><span>Presented Pancake Multisource Holography at ICCP 2026 in Princeton, NJ.</span></li>
+      <li><time datetime="2025">2025</time><span>Received the William J. Happel Fellowship in Electrical and Computer Engineering at CMU.</span></li>
+      <li><time datetime="2023-08">Aug 2023</time><span>Started my PhD at CMU, with the Dean's Fellowship of the Carnegie Institute of Technology.</span></li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Other projects</h2>
+    <ul class="plain">
+      <li><b>Wide field-of-view stereoscopic display design</b> <span class="meta">· Image Science Lab, CMU · 2023 to 2024 · manuscript in preparation</span><br>An n-fold rotationally symmetric near-eye display that uses eye rotation and foveated vision to decouple the field of view from the eyebox, with Platonic-solid eyepiece geometries that keep artifacts outside the fovea; a prototype with a 90° temporal field of view built from off-the-shelf parts.</li>
+      <li><b>Single-photon stereo imaging</b> <span class="meta">· WISION Lab, UW–Madison, and CI Lab, IIT Madras · with Prof. Mohit Gupta · 2022 to 2023</span><br>A deformable spatiotemporal feature extractor for stereo matching on single-photon camera data, which improves matching over conventional feature extractors.</li>
+      <li><b>Lensless stereo imaging</b> <span class="meta">· CI Lab, IIT Madras · with Prof. Kaushik Mitra · 2022</span><br>An end-to-end network that jointly learns measurement inversion and disparity for lensless stereo cameras, robust to cropped measurements.</li>
+    </ul>
+  </section>
+
+  <section id="honors">
+    <h2>Honors and teaching</h2>
+    <div class="rows">
+      <div><span>William J. Happel Fellowship in Electrical and Computer Engineering, Carnegie Mellon University</span><span>2025</span></div>
+      <div><span>Dean's Fellowship, Carnegie Institute of Technology, Carnegie Mellon University</span><span>2023</span></div>
+      <div><span>KVPY Fellowship, Government of India (AIR 607)</span><span>2018</span></div>
+      <div><span>Teaching Assistant, 18-290 Signals and Systems, Carnegie Mellon University</span><span>Spring 2025</span></div>
+    </div>
+  </section>
+
+  <footer>Last updated November 2026.</footer>
+</div>
+<!--BODY-END-->
+</body>
+</html>
